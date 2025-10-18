@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/2025-0715-mt.iml" filepath="$PROJECT_DIR$/.idea/2025-0715-mt.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hsr-learn/hsr-learn.iml" filepath="$PROJECT_DIR$/hsr-learn/hsr-learn.iml" />
+    </modules>
+  </component>
+</project>
